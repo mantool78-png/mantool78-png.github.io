@@ -2,6 +2,9 @@ name: Обновить цифры
 
 on:
   schedule:
+    # Пока этот job почти непрерывно in_progress, GitHub редко доставляет
+    # cron, а доставленный запуск эта же группа отменяет следующим dispatch.
+    # После startup_failure цепочку поднимает refresh-watchdog.yml.
     - cron: "8,23,38,53 * * * *"
   workflow_dispatch:
   push:

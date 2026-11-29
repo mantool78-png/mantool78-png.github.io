@@ -1,0 +1,49 @@
+name: Запасной съём цифр
+
+# Основной workflow почти непрерывно in_progress: GitHub из-за этого редко
+# создаёт его schedule, а созданный запуск группа refresh-stats отменяет
+# следующим dispatch. startup_failure принятого dispatch тогда гасит цепочку
+# молча. Этот workflow в другой группе concurrency проверяет очередь и,
+# если съём не идёт, ставит его снова с теми же повторами.
+on:
+  schedule:
+    - cron: "5,20,35,50 * * * *"
+  workflow_run:
+    workflows: ["Обновить цифры"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-watchdog
+  cancel-in-progress: false
+
+jobs:
+  revive:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'startup_failure' ||
+      github.event.workflow_run.conclusion == 'failure' ||
+      github.event.workflow_run.conclusion == 'timed_out' ||
+      github.event.workflow_run.conclusion == 'cancelled'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Поднять цепочку, если она оборвалась
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Asia/Yekaterinburg
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          VK_ACCESS_TOKEN: ${{ secrets.VK_ACCESS_TOKEN }}
+          DISPATCH_MODE: watchdog
+          CONFIRM_QUEUED_IS_SUCCESS: "0"
+          DISPATCH_CONFIRM_SECONDS: "180"
+        run: bash .github/scripts/dispatch_next.sh
