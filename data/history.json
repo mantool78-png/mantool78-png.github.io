@@ -656,7 +656,7 @@
       "tiktok": 1030
     },
     "2026-12-12": {
-      "telegram": 6627,
+      "telegram": 6625,
       "tiktok": 1029,
       "youtube": 2910,
       "max": 864,
@@ -666,7 +666,7 @@
   },
   "insights": {
     "telegram": {
-      "reach": 1890,
+      "reach": 1892,
       "best_post": {
         "url": "https://t.me/ACROTIM/4846",
         "views": 2440,
@@ -675,10 +675,10 @@
       }
     },
     "vk": {
-      "reach": 1188,
+      "reach": 1189,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11228",
-        "views": 2725,
+        "views": 2731,
         "title": "Чемпионат России по спортивной акробатике 2026 — нарезка лучших моментов. Музыка: «Aggressor», Kevin MacLeod (incompetech.com), CC BY 4.0.…",
         "date": "2026-12-06"
       }
