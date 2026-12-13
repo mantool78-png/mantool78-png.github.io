@@ -666,15 +666,15 @@
     "2026-12-13": {
       "youtube": 2910,
       "telegram": 6622,
-      "tiktok": 1032,
+      "tiktok": 1033,
       "max": 868,
-      "vk": 13994,
+      "vk": 13993,
       "dzen": 186
     }
   },
   "insights": {
     "telegram": {
-      "reach": 1905,
+      "reach": 1906,
       "best_post": {
         "url": "https://t.me/ACROTIM/4849",
         "views": 2250,
@@ -683,7 +683,7 @@
       }
     },
     "vk": {
-      "reach": 1167,
+      "reach": 1168,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11228",
         "views": 2847,
