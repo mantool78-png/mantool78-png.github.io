@@ -690,7 +690,7 @@
     "2026-12-16": {
       "youtube": 2910,
       "telegram": 6618,
-      "tiktok": 1048,
+      "tiktok": 0,
       "max": 879,
       "vk": 14004,
       "dzen": 186
@@ -698,7 +698,7 @@
   },
   "insights": {
     "telegram": {
-      "reach": 1991,
+      "reach": 1993,
       "best_post": {
         "url": "https://t.me/ACROTIM/4859",
         "views": 2520,
@@ -707,7 +707,7 @@
       }
     },
     "vk": {
-      "reach": 1054,
+      "reach": 1055,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11259",
         "views": 2622,
