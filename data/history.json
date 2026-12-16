@@ -691,14 +691,14 @@
       "youtube": 2910,
       "telegram": 6619,
       "tiktok": 1049,
-      "max": 879,
+      "max": 880,
       "vk": 14005,
       "dzen": 186
     }
   },
   "insights": {
     "telegram": {
-      "reach": 2014,
+      "reach": 2015,
       "best_post": {
         "url": "https://t.me/ACROTIM/4859",
         "views": 2530,
@@ -707,7 +707,7 @@
       }
     },
     "vk": {
-      "reach": 1029,
+      "reach": 1032,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11259",
         "views": 2623,
