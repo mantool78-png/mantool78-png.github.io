@@ -2,8 +2,8 @@
   "networks": [
     {
       "id": "telegram",
-      "count": 6611,
-      "delta": 0,
+      "count": 6610,
+      "delta": -1,
       "series": [
         6623,
         6617,
@@ -11,7 +11,7 @@
         6615,
         6615,
         6611,
-        6611
+        6610
       ],
       "history": [
         {
@@ -376,10 +376,10 @@
         },
         {
           "date": "2026-12-20",
-          "count": 6611
+          "count": 6610
         }
       ],
-      "reach": 1954,
+      "reach": 1956,
       "best_post": {
         "url": "https://t.me/ACROTIM/4865",
         "views": 2450,
@@ -1146,7 +1146,7 @@
           "count": 14015
         }
       ],
-      "reach": 1278,
+      "reach": 1281,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11273",
         "views": 2323,
@@ -2291,5 +2291,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-20T00:28:52+05:00"
+  "generated_at": "2026-12-20T00:44:35+05:00"
 }
