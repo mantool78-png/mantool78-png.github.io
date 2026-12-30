@@ -802,7 +802,7 @@
     "2026-12-30": {
       "telegram": 6600,
       "max": 1104,
-      "tiktok": 1081,
+      "tiktok": 1082,
       "youtube": 2910,
       "vk": 14016,
       "dzen": 188
@@ -819,7 +819,7 @@
       }
     },
     "vk": {
-      "reach": 898,
+      "reach": 899,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11338",
         "views": 1964,
