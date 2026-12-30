@@ -800,9 +800,9 @@
       "dzen": 188
     },
     "2026-12-30": {
-      "telegram": 6600,
+      "telegram": 6601,
       "max": 1104,
-      "tiktok": 1078,
+      "tiktok": 1079,
       "youtube": 2910,
       "vk": 14017,
       "dzen": 188
@@ -810,7 +810,7 @@
   },
   "insights": {
     "telegram": {
-      "reach": 1784,
+      "reach": 1788,
       "best_post": {
         "url": "https://t.me/ACROTIM/4910",
         "views": 2190,
@@ -819,7 +819,7 @@
       }
     },
     "vk": {
-      "reach": 843,
+      "reach": 846,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11338",
         "views": 1951,
