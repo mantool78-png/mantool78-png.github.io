@@ -809,7 +809,7 @@
     },
     "2026-12-31": {
       "youtube": 2910,
-      "telegram": 6600,
+      "telegram": 6601,
       "tiktok": 1082,
       "max": 1104,
       "vk": 14017,
@@ -818,16 +818,16 @@
   },
   "insights": {
     "telegram": {
-      "reach": 1721,
+      "reach": 1729,
       "best_post": {
         "url": "https://t.me/ACROTIM/4911",
-        "views": 2190,
+        "views": 2200,
         "title": "До нового года 7 дней 🎄 Уже готовы? 🧐 Слово Акробата Прислать свое видео Мы в MAX",
         "date": "2026-12-24"
       }
     },
     "vk": {
-      "reach": 925,
+      "reach": 926,
       "best_post": {
         "url": "https://vk.ru/wall-225676956_11338",
         "views": 1974,
